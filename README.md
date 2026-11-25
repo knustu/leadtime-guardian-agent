@@ -1,5 +1,7 @@
 # LeadTime Guardian Agent
 
+[문서 찾아보기](docs/README.md)에서 설계, 실행, Python Safety V6 검증 기록을 확인할 수 있습니다.
+
 환경 이전 및 개발 재개: **[Chrome Work 인계 문서](docs/WORK_HANDOFF.md)**.
 
 Python 안전성 V6의 최신 구현·검증·통합 계약: **[개발 보고서 및 팀 인계](docs/PYTHON_SAFETY_V6_HANDOFF.md)**.
